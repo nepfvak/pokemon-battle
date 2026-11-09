@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f4f4f6;
+  color: #222;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+h1 {
+  margin: 0 0 4px;
+}
+
+.subtitle {
+  margin: 0 0 20px;
+  color: #555;
+}
+
+#battle-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+#battle-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#battle-form input {
+  padding: 8px 10px;
+  font-size: 16px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+
+.vs {
+  padding-bottom: 10px;
+  font-weight: 700;
+  color: #666;
+}
+
+button {
+  padding: 8px 16px;
+  font-size: 15px;
+  border: 1px solid #888;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+#battle-form button {
+  background: #d33;
+  border-color: #b22;
+  color: #fff;
+  font-weight: 700;
+}
+
+#message {
+  min-height: 1.5em;
+  margin: 16px 0;
+  color: #b00020;
+  font-weight: 600;
+}
+
+.log-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 8px;
+}
+
+.log-header h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.battle {
+  margin-top: 16px;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.battle h3 {
+  margin: 0 0 12px;
+}
+
+.fighters {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.pokemon {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+  background: #fafafa;
+  border-radius: 6px;
+}
+
+.pokemon img {
+  width: 96px;
+  height: 96px;
+}
+
+.pokemon p {
+  margin: 2px 0;
+}
+
+.pokemon .name {
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+@media (max-width: 520px) {
+  .fighters {
+    flex-direction: column;
+  }
+}
